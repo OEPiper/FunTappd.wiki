@@ -6,7 +6,9 @@
 
 ## Comments
 * Users can leave comments on other people's reviews
-* People can also "toast" a review which is similar to a like
+
+## Toasts
+* When people see a review they like, they can "toast" it which is similar to a like
 
 ## AWS Implementation
 * When leaving a review, the user can add a picture of the venue or the beer that they are drinking
