@@ -17,7 +17,6 @@
 | id          | integer   | not null, primary key |
 | name        | string    | not null              |
 | location    | string    |                       |
-| rating      | decimal   | not null              |
 | userId      | integer   | not null, foreign key |
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
@@ -32,7 +31,6 @@
 | name          | string    | not null              |
 | ABV           | decimal   | not null              |
 | IBU           | integer   | not null              |
-| rating        | decimal   |                       |
 | userId        | integer   | not null, foreign key |
 | venueId       | integer   | not null, foreign key |
 | created_at    | datetime  | not null              |
